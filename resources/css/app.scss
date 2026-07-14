@@ -1,0 +1,23 @@
+// ==========================================================================
+// resources/css/app.scss
+// Entry point Vite. Bootstrap di-import via npm (bukan CDN), lalu ditimpa
+// dengan variabel warna Komite SPKN sebelum kode Bootstrap-nya di-compile.
+// ==========================================================================
+
+// 1) Override variabel Bootstrap dengan palet SPKN (navy & emas)
+//    Ini harus dilakukan SEBELUM @import bootstrap agar variabelnya kepakai.
+$primary:       #1B3B6F; // spkn-navy
+$secondary:     #D9A441; // spkn-gold
+$success:       #2E7D6B; // spkn-green
+$body-color:    #14294E; // spkn-navy-dark
+$body-bg:       #ffffff;
+$font-family-base: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+$border-radius: 0.6rem;
+$border-radius-lg: 0.9rem;
+
+// 2) Import seluruh Bootstrap (Sass) dari node_modules
+@import "bootstrap/scss/bootstrap";
+
+// 3) Custom style khusus halaman Komite SPKN
+//    (disalin & dirapikan dari public/css/custom.css)
+@import 'spkn-custom';

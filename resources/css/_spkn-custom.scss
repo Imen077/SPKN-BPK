@@ -1,0 +1,307 @@
+:root {
+    --spkn-navy: #1B3B6F;
+    --spkn-navy-dark: #14294E;
+    --spkn-gold: #D9A441;
+    --spkn-gold-dark: #C4913A;
+    --spkn-green: #2E7D6B;
+    --spkn-bg: #F5F7FB;
+    --spkn-text-muted: #5B6472;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #ffffff;
+    color: var(--spkn-navy-dark);
+}
+
+/* ---------- Navbar ---------- */
+.spkn-navbar {
+    background: #ffffff;
+    padding-top: 1.1rem;
+    padding-bottom: 1.1rem;
+    border-bottom: 1px solid #EDEFF3;
+}
+
+.brand-text {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--spkn-navy-dark);
+}
+
+.spkn-navbar .nav-link {
+    color: var(--spkn-navy-dark);
+    font-weight: 500;
+    padding: 0.55rem 1rem;
+}
+
+.spkn-navbar .nav-pill-active {
+    background: var(--spkn-navy);
+    color: #fff !important;
+    border-radius: 999px;
+    padding: 0.55rem 1.4rem;
+    font-weight: 600;
+}
+
+.spkn-navbar .nav-pill-active:hover {
+    color: #fff;
+    opacity: 0.92;
+}
+
+.spkn-navbar .dropdown-menu {
+    border: none;
+    box-shadow: 0 12px 28px rgba(20, 41, 78, 0.12);
+    border-radius: 12px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background: var(--spkn-bg);
+}
+
+.badge-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #E7F3EF;
+    color: var(--spkn-green);
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    margin-bottom: 1.75rem;
+}
+
+.hero-title {
+    font-weight: 800;
+    font-size: clamp(2.4rem, 4.4vw, 3.4rem);
+    line-height: 1.12;
+    color: var(--spkn-navy-dark);
+    margin-bottom: 1.5rem;
+}
+
+.hero-lead {
+    font-size: 1.08rem;
+    color: var(--spkn-text-muted);
+    max-width: 34rem;
+    line-height: 1.7;
+    margin-bottom: 2.25rem;
+}
+
+.btn-spkn-primary {
+    background: var(--spkn-gold);
+    color: var(--spkn-navy-dark);
+    font-weight: 700;
+    border: none;
+    border-radius: 999px;
+    padding: 0.85rem 1.75rem;
+}
+
+.btn-spkn-primary:hover {
+    background: var(--spkn-gold-dark);
+    color: var(--spkn-navy-dark);
+}
+
+.btn-spkn-outline {
+    background: transparent;
+    color: var(--spkn-navy-dark);
+    font-weight: 700;
+    border: 1.5px solid var(--spkn-navy);
+    border-radius: 999px;
+    padding: 0.85rem 1.75rem;
+}
+
+.btn-spkn-outline:hover {
+    background: var(--spkn-navy);
+    color: #fff;
+}
+
+/* ---------- Stats ---------- */
+.stat-row {
+    max-width: 32rem;
+}
+
+.stat-box {
+    background: #fff;
+    border-radius: 14px;
+    padding: 1.1rem 1rem;
+    box-shadow: 0 6px 18px rgba(20, 41, 78, 0.06);
+    height: 100%;
+}
+
+.stat-value {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--spkn-navy-dark);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: var(--spkn-text-muted);
+    margin-top: 0.2rem;
+}
+
+/* ---------- Hero visual card ---------- */
+.hero-visual-wrap {
+    position: relative;
+    max-width: 30rem;
+    margin-inline: auto;
+}
+
+.hero-card {
+    position: relative;
+    background: linear-gradient(160deg, #1B3B6F 0%, #14294E 55%, #3B6FA8 100%);
+    border-radius: 26px;
+    padding: 2.75rem 2.25rem;
+    overflow: hidden;
+    min-height: 24rem;
+    box-shadow: 0 30px 60px rgba(20, 41, 78, 0.25);
+}
+
+.hero-card-accent {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 5rem;
+    height: 6rem;
+    background: var(--spkn-gold);
+    border-bottom-left-radius: 18px;
+}
+
+.hero-card-bar {
+    position: absolute;
+    left: 2.25rem;
+    bottom: 2rem;
+    width: 5.5rem;
+    height: 9rem;
+    background: linear-gradient(180deg, var(--spkn-gold) 0%, rgba(217, 164, 65, 0.15) 100%);
+    border-radius: 6px;
+    z-index: 0;
+}
+
+.hero-emblem {
+    margin-bottom: 1.75rem;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-card-body {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-card-title {
+    color: #fff;
+    font-weight: 800;
+    font-size: 3.2rem;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.75rem;
+}
+
+.hero-card-subtitle {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1.25;
+    margin-bottom: 2.5rem;
+}
+
+.hero-card-footnote {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+/* ---------- Floating revision card ---------- */
+.hero-floating-card {
+    position: absolute;
+    left: -1.25rem;
+    bottom: -1.5rem;
+    background: #fff;
+    border-radius: 18px;
+    padding: 1.1rem 1.3rem;
+    box-shadow: 0 20px 40px rgba(20, 41, 78, 0.18);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 17rem;
+}
+
+.floating-card-title {
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--spkn-navy-dark);
+}
+
+.floating-card-desc {
+    font-size: 0.78rem;
+    color: var(--spkn-text-muted);
+}
+
+.progress-ring {
+    --size: 3.4rem;
+    --thickness: 5px;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.78rem;
+    color: var(--spkn-navy-dark);
+    background: conic-gradient(var(--spkn-gold) calc(var(--progress) * 1%), #EDEFF3 0);
+    position: relative;
+}
+
+.progress-ring::before {
+    content: "";
+    position: absolute;
+    inset: var(--thickness);
+    border-radius: 50%;
+    background: #fff;
+}
+
+.progress-ring span {
+    position: relative;
+    z-index: 1;
+}
+
+/* ---------- Footer ---------- */
+.spkn-footer {
+    border-top: 1px solid #EDEFF3;
+    background: #fff;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 991.98px) {
+    .hero-visual-wrap {
+        max-width: 26rem;
+    }
+
+    .hero-floating-card {
+        left: 0.75rem;
+        bottom: -1.25rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .hero-card-title {
+        font-size: 2.4rem;
+    }
+
+    .hero-card-subtitle {
+        font-size: 1.25rem;
+    }
+
+    .hero-floating-card {
+        position: static;
+        margin-top: 1.5rem;
+        max-width: 100%;
+    }
+}
